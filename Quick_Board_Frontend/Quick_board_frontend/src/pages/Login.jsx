@@ -243,11 +243,11 @@ const LoginPage = () => {
                                     Remember me
                                 </label>
                             </div>
-                            <div className="text-sm">
+                            {/* <div className="text-sm">
                                 <a href="#" className="font-medium text-blue-600 hover:text-blue-500 transition-colors">
                                     Forgot password?
                                 </a>
-                            </div>
+                            </div> */}
                         </div>
 
                         {/* Submit Button - FIXED: Using proper button element */}
